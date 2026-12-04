@@ -11,4 +11,4 @@ Semester: Fall 2026\
 Data Acquisition and Transformation, Data Visualization and Communication, Exploratory Data Mining and Project Synthesis}
 
 ##Skills
-bbbbbb
+Slide Design, Communication, Data Visualization, Data Scraping and Cleaning, API access use
